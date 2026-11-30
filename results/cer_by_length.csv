@@ -1,0 +1,21 @@
+system,length,n,cer
+Avro Phonetic (rules),≤20,417,0.31794492760747073
+Avro Phonetic (rules),21–40,759,0.2935455687931963
+Avro Phonetic (rules),41–80,828,0.28991193460476233
+Avro Phonetic (rules),81–160,394,0.2859236450218084
+Avro Phonetic (rules),>160,101,0.2693684471862301
+Char-Transformer (greedy),≤20,417,0.12880620047041044
+Char-Transformer (greedy),21–40,759,0.12408043525840992
+Char-Transformer (greedy),41–80,828,0.13940973298696976
+Char-Transformer (greedy),81–160,394,0.20372058970724813
+Char-Transformer (greedy),>160,101,0.4272216303135534
+Char-Transformer (beam 4),≤20,417,0.1236171993506307
+Char-Transformer (beam 4),21–40,759,0.11681253858440126
+Char-Transformer (beam 4),41–80,828,0.12740236939288924
+Char-Transformer (beam 4),81–160,394,0.1868962974722899
+Char-Transformer (beam 4),>160,101,0.4169744821684744
+Char-Transformer (word-by-word),≤20,417,0.24636652248219182
+Char-Transformer (word-by-word),21–40,759,0.20954315869919107
+Char-Transformer (word-by-word),41–80,828,0.21865991985653238
+Char-Transformer (word-by-word),81–160,394,0.2148321942217561
+Char-Transformer (word-by-word),>160,101,0.2005645700924938
